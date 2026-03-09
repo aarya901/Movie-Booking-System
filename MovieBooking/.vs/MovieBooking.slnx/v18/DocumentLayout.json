@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\app dev\\MovieBooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|d:\\app dev\\moviebooking\\userticket.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:userticket.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|d:\\app dev\\moviebooking\\userticket.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:userticket.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|d:\\app dev\\moviebooking\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|d:\\app dev\\moviebooking\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\ticketdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:ticketdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\userdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:userdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\userdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:userdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\theaterdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:theaterdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\theaterdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:theaterdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\theatercityhall.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:theatercityhall.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\theatercityhall.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:theatercityhall.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\halldetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:halldetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\halldetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:halldetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\ticketdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:ticketdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\moviedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:moviedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\moviedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:moviedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\moviedetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:moviedetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\showdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:showdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\showdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:showdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|D:\\app dev\\MovieBooking\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{722B8647-9239-4B73-9526-A7C09187084A}|MovieBooking.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.aspx.designer.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\Default.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Default.aspx.designer.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\Default.aspx.designer.cs",
+              "RelativeToolTip": "Default.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:13:56.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Default.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\Default.aspx.cs",
+              "RelativeToolTip": "Default.aspx.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T13:57:09.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserTicket.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\UserTicket.aspx.cs",
+              "RelativeDocumentMoniker": "UserTicket.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\UserTicket.aspx.cs",
+              "RelativeToolTip": "UserTicket.aspx.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:11:30.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserTicket.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\UserTicket.aspx",
+              "RelativeDocumentMoniker": "UserTicket.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\UserTicket.aspx",
+              "RelativeToolTip": "UserTicket.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-09T05:11:11.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TicketDetails.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\TicketDetails.aspx.cs",
+              "RelativeDocumentMoniker": "TicketDetails.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\TicketDetails.aspx.cs",
+              "RelativeToolTip": "TicketDetails.aspx.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:45:20.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\Default.aspx",
+              "RelativeDocumentMoniker": "Default.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\Default.aspx",
+              "RelativeToolTip": "Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T13:55:53.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TheaterDetails.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\TheaterDetails.aspx.cs",
+              "RelativeDocumentMoniker": "TheaterDetails.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\TheaterDetails.aspx.cs",
+              "RelativeToolTip": "TheaterDetails.aspx.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:48:33.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TheaterDetails.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\TheaterDetails.aspx",
+              "RelativeDocumentMoniker": "TheaterDetails.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\TheaterDetails.aspx",
+              "RelativeToolTip": "TheaterDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T11:47:19.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserDetails.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\UserDetails.aspx",
+              "RelativeDocumentMoniker": "UserDetails.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\UserDetails.aspx",
+              "RelativeToolTip": "UserDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T11:30:01.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserDetails.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\UserDetails.aspx.cs",
+              "RelativeDocumentMoniker": "UserDetails.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\UserDetails.aspx.cs",
+              "RelativeToolTip": "UserDetails.aspx.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:39:33.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TheaterCityHall.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\TheaterCityHall.aspx",
+              "RelativeDocumentMoniker": "TheaterCityHall.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\TheaterCityHall.aspx",
+              "RelativeToolTip": "TheaterCityHall.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T13:27:51.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TheaterCityHall.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\TheaterCityHall.aspx.cs",
+              "RelativeDocumentMoniker": "TheaterCityHall.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\TheaterCityHall.aspx.cs",
+              "RelativeToolTip": "TheaterCityHall.aspx.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAUwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T13:28:02.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HallDetails.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\HallDetails.aspx.cs",
+              "RelativeDocumentMoniker": "HallDetails.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\HallDetails.aspx.cs",
+              "RelativeToolTip": "HallDetails.aspx.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T13:14:25.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ShowDetails.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\ShowDetails.aspx.cs",
+              "RelativeDocumentMoniker": "ShowDetails.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\ShowDetails.aspx.cs",
+              "RelativeToolTip": "ShowDetails.aspx.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:48:46.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HallDetails.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\HallDetails.aspx",
+              "RelativeDocumentMoniker": "HallDetails.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\HallDetails.aspx",
+              "RelativeToolTip": "HallDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T13:14:14.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TicketDetails.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\TicketDetails.aspx",
+              "RelativeDocumentMoniker": "TicketDetails.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\TicketDetails.aspx",
+              "RelativeToolTip": "TicketDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T11:32:47.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MovieDetails.aspx.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\MovieDetails.aspx.cs",
+              "RelativeDocumentMoniker": "MovieDetails.aspx.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\MovieDetails.aspx.cs",
+              "RelativeToolTip": "MovieDetails.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:48:18.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MovieDetails.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\MovieDetails.aspx",
+              "RelativeDocumentMoniker": "MovieDetails.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\MovieDetails.aspx",
+              "RelativeToolTip": "MovieDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T11:31:26.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ShowDetails.aspx",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\ShowDetails.aspx",
+              "RelativeDocumentMoniker": "ShowDetails.aspx",
+              "ToolTip": "D:\\app dev\\MovieBooking\\ShowDetails.aspx",
+              "RelativeToolTip": "ShowDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T11:32:07.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MovieDetails.aspx.designer.cs",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\MovieDetails.aspx.designer.cs",
+              "RelativeDocumentMoniker": "MovieDetails.aspx.designer.cs",
+              "ToolTip": "D:\\app dev\\MovieBooking\\MovieDetails.aspx.designer.cs",
+              "RelativeToolTip": "MovieDetails.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:03:28.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\app dev\\MovieBooking\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "D:\\app dev\\MovieBooking\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-04T14:03:12.772Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
